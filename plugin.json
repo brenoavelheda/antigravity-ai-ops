@@ -1,0 +1,11 @@
+{
+  "name": "antigravity-ai-ops-bootstrap",
+  "displayName": "Antigravity AI Ops — Bootstrap Framework",
+  "version": "1.0.0",
+  "description": "Framework modular e adaptativo para configurar o Antigravity + Gemini 4 (AGENTS.md enxuto, roteamento de modelos, skills sob demanda, hooks determinísticos, Decisions API, /swarm e automações) de acordo com o trabalho de cada pessoa.",
+  "suggestedPrompts": [
+    "Instale e adapte o framework antigravity-ai-ops para o meu fluxo de trabalho diário",
+    "Audite minha configuração atual do Antigravity (plugins ociosos, regras, hooks) e monte meu plugin pessoal enxuto",
+    "Crie um pipeline com gemini-decision-2 + /swarm + verificação visual para um dos meus projetos"
+  ]
+}

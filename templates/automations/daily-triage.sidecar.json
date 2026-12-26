@@ -1,0 +1,21 @@
+{
+  "builtin": "schedule",
+  "args": [
+    "CRON_TZ=America/Sao_Paulo 0 8 * * 1-5",
+    "agentapi",
+    "new-conversation",
+    "--model=flash",
+    "--",
+    "Faça uma triagem matinal enxuta em modo somente leitura: verifique e-mails não lidos das últimas 48h relevantes para trabalho/contas/prazos e arquivos recentes no Drive. Organize em 3 blocos (HOJE, ESTA SEMANA, MONITORAR) com no máximo 4 a 5 ações concretas. Nunca envie e-mails nem altere arquivos."
+  ],
+  "restart_policy": "always",
+  "display_name": "Daily Morning Triage",
+  "description": "Template de automação matinal (inicia DESABILITADA). Ajuste o CRON_TZ, o horário e os access_grants antes de habilitar.",
+  "agent_permissions": {
+    "access_grants": [
+      "command(gmail readonly search)",
+      "command(gmail readonly read)",
+      "command(gdrive readonly recent)"
+    ]
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "draftOnlyEmail": true,
+  "driveSafety": true,
+  "deployGate": true,
+  "destructiveGitOrShell": true
+}
