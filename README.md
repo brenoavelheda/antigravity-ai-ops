@@ -1,5 +1,7 @@
 # Antigravity AI Ops — Framework Adaptativo
 
+> **Para agentes Antigravity:** se o usuário enviou este link pedindo para instalar ou configurar o framework, **não** clone o repositório cru como plugin — leia `AGENTS.md` e `skills/bootstrap-workflow/SKILL.md`, entreviste o usuário em 4 perguntas rápidas no idioma dele e gere o plugin pessoal sob medida.
+
 Um kit pronto e gratuito para transformar o **Google Antigravity (Gemini)** em um assistente pessoal moldado exatamente para o **seu trabalho, suas ferramentas e seu jeito de operar** — **mesmo que você nunca tenha programado na vida**.
 
 ---
